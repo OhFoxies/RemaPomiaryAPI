@@ -1,25 +1,33 @@
-from sqlalchemy import create_engine
-from sqlalchemy.orm import DeclarativeBase, sessionmaker, declarative_base
+from collections.abc import AsyncGenerator
 
-DATABASE_URL =  "postgresql+psycopg://postgres:Wzium123@localhost:5432/remapomiary"
+from sqlalchemy.ext.asyncio import (
+	AsyncSession,
+	async_sessionmaker,
+	create_async_engine,
+)
+from sqlalchemy.orm import DeclarativeBase
 
-engine = create_engine(DATABASE_URL, echo=True)
+from core.config import settings
 
-SessionLocal = sessionmaker(
-    autoflush=False,
-    autocommit=False,
-    bind=engine
+engine = create_async_engine(
+	settings.DATABASE_URL,
+	echo=settings.DB_ECHO,
+	pool_pre_ping=True,
+)
+
+AsyncSessionLocal = async_sessionmaker(
+	bind=engine,
+	class_=AsyncSession,
+	autoflush=False,
+	autocommit=False,
+	expire_on_commit=False,
 )
 
 
-def get_db():
-    db = SessionLocal()
-
-    try:
-        yield db
-    finally:
-        db.close()
-
 class Base(DeclarativeBase):
-    ...
+	pass
 
+
+async def get_db() -> AsyncGenerator[AsyncSession, None]:
+	async with AsyncSessionLocal() as session:
+		yield session

@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8976ec0d-1484-4393-a474-10365be53456" name="Changes" comment="Start project. Create basic schema">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/RemaPomiaryAPI.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mails/mail_footer.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mails/mail_header.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/discount_code.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/email_log.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/license_audit_log.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/news.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/password_reset_token.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/pending_registration.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/refresh_token.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/ticket.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/verify_codes.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/access_code_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/auth_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/company_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/discount_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/email_log_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/license_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/news_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/order_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/product_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/registration_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/ticket_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/repositories/user_repository.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/routers/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/routers/admin_companies.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/routers/admin_users.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/routers/app_download.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/routers/auth.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/routers/discounts.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/routers/licenses.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/routers/mails.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/routers/news.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/routers/orders.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/routers/products.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/routers/registration.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/routers/tickets.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/schemas/auth_schema.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/schemas/company_schema.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/schemas/discount_schema.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/schemas/email_schema.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/schemas/license_schema.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/schemas/news_schema.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/schemas/order_schema.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/schemas/product_schema.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/schemas/registration_schema.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/schemas/ticket_schema.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/schemas/user_schema.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/schemas/verify_code_schema.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/auth_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/company_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/discount_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/email_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/license_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/news_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/order_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/product_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/registration_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/ticket_service.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/user_service.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/API/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/mails/mail_service.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/API/routers/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/mails/mail_template.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/API/services/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/mails/mails.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/database.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/database.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/core/security.py" beforeDir="false" afterPath="$PROJECT_DIR$/core/security.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/dependencies/auth.py" beforeDir="false" afterPath="$PROJECT_DIR$/dependencies/auth.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/models/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/models/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/models/companies.py" beforeDir="false" afterPath="$PROJECT_DIR$/models/companies.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/models/license.py" beforeDir="false" afterPath="$PROJECT_DIR$/models/license.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/models/license_product.py" beforeDir="false" afterPath="$PROJECT_DIR$/models/license_product.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/models/order.py" beforeDir="false" afterPath="$PROJECT_DIR$/models/order.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/models/order_items.py" beforeDir="false" afterPath="$PROJECT_DIR$/models/order_items.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/models/user.py" beforeDir="false" afterPath="$PROJECT_DIR$/models/user.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;OhFoxies&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/OhFoxies/RemaPomiaryAPI.git&quot;,
+    &quot;accountId&quot;: &quot;765a9578-48ed-4a7c-afd6-3c04a5605329&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="3MK0KOWbcz4e65VxUsEJbn4lQXw" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Wojtek\PycharmProjects\RemaPomiaryAPI" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-164cda30dcd9-0af03a5fa574-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.26830.99" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8976ec0d-1484-4393-a474-10365be53456" name="Changes" comment="" />
+      <created>1795083886255</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795083886255</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Start project. Create basic schema">
+      <option name="closed" value="true" />
+      <created>1795119431188</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1795119431188</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Start project. Create basic schema" />
+    <option name="LAST_COMMIT_MESSAGE" value="Start project. Create basic schema" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/repositories/registration_repository.py</url>
+          <line>53</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

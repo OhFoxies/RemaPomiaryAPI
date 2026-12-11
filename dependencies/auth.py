@@ -1,49 +1,60 @@
-from fastapi import Depends, HTTPException
-from fastapi.security import OAuth2PasswordBearer
-from sqlalchemy.orm import Session
 import jwt
+from fastapi import Depends, HTTPException, status
+from fastapi.security import OAuth2PasswordBearer
+from sqlalchemy import select
+from sqlalchemy.ext.asyncio import AsyncSession
+from sqlalchemy.orm import selectinload
 
-from core.security import decode_access_token
 from core.database import get_db
+from core.security import decode_access_token
 from models.user import User
 
-oauth2_scheme = OAuth2PasswordBearer(
-    tokenUrl="/auth/login"
-)
+oauth2_scheme = OAuth2PasswordBearer(tokenUrl="/auth/token")
 
 
-def get_current_user(
-    token: str = Depends(oauth2_scheme),
-    db: Session = Depends(get_db)
-):
-    try:
-        payload = decode_access_token(token)
-        user_id = int(payload["sub"])
+async def get_current_user(
+	token: str = Depends(oauth2_scheme),
+	db: AsyncSession = Depends(get_db),
+) -> User:
+	try:
+		payload = decode_access_token(token)
+		user_id = int(payload["sub"])
+	except (jwt.InvalidTokenError, KeyError, ValueError):
+		raise HTTPException(
+			status_code=status.HTTP_401_UNAUTHORIZED,
+			detail="Nieprawidłowy lub wygasły token",
+			headers={"WWW-Authenticate": "Bearer"},
+		)
 
-    except (jwt.InvalidTokenError, KeyError, ValueError):
-        raise HTTPException(
-            status_code=401,
-            detail="Invalid or expired token"
-        )
+	stmt = (
+		select(User)
+		.options(selectinload(User.company))
+		.where(User.id == user_id)
+	)
+	user = (await db.execute(stmt)).scalar_one_or_none()
 
-    user = db.get(User, user_id)
+	if user is None:
+		raise HTTPException(
+			status_code=status.HTTP_401_UNAUTHORIZED,
+			detail="Nie znaleziono użytkownika",
+			headers={"WWW-Authenticate": "Bearer"},
+		)
 
-    if user is None:
-        raise HTTPException(
-            status_code=401,
-            detail="User not found"
-        )
+	if not user.is_active:
+		raise HTTPException(
+			status_code=status.HTTP_403_FORBIDDEN,
+			detail="Konto użytkownika jest nieaktywne",
+		)
 
-    return user
+	return user
 
 
-def require_admin(
-    current_user: User = Depends(get_current_user)
-):
-    if current_user.role != "ADMIN":
-        raise HTTPException(
-            status_code=403,
-            detail="Admin privileges required"
-        )
-
-    return current_user
+async def require_admin(
+	current_user: User = Depends(get_current_user),
+) -> User:
+	if current_user.role != "admin":
+		raise HTTPException(
+			status_code=status.HTTP_403_FORBIDDEN,
+			detail="Wymagane uprawnienia administratora",
+		)
+	return current_user
